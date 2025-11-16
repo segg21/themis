@@ -23,6 +23,6 @@
   },
   "homepage": "https://www.cossacklabs.com/themis/",
   "devDependencies": {
-    "mocha": "^7.1.1"
+    "mocha": "^11.7.5"
   }
 }
